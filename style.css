@@ -1,0 +1,25 @@
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+input, textarea {
+  display: block;
+  width: 300px;
+  margin: 10px 0;
+  padding: 8px;
+}
+
+button {
+  padding: 8px 12px;
+  background: blue;
+  color: white;
+  border: none;
+}
+
+.post {
+  background: white;
+  padding: 10px;
+  margin-top: 10px;
+}
